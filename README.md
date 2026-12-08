@@ -45,7 +45,7 @@ I'm passionate about software development, modern web technologies, and building
 ### 🌐 Frontend Development
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,bootstrap" />
+<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,bootstrap,Next,Node" />
 </p>
 
 ### 🗄️ Database & Development Tools
